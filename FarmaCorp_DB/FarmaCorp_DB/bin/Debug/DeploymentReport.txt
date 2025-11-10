@@ -1,0 +1,45 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[BusinessStrategy] (Table)
+       [dbo].[Categorias] (Table)
+       [dbo].[CodigosBarras] (Table)
+       [dbo].[ExpProductos] (Table)
+       [dbo].[Productos] (Table)
+       [dbo].[ProductosCategorias] (Table)
+       [dbo].[TiposProducto] (Table)
+       [dbo].[VentaExpress] (Table)
+       Default Constraint: unnamed constraint on [dbo].[BusinessStrategy] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[BusinessStrategy] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[Categorias] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[ExpProductos] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[Productos] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[Productos] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[ProductosCategorias] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[VentaExpress] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[VentaExpress] (Default Constraint)
+       [dbo].[FK_Categorias_Parent] (Foreign Key)
+       [dbo].[FK_CodigosBarras_Producto] (Foreign Key)
+       [dbo].[FK_ExpProductos_Tipo] (Foreign Key)
+       [dbo].[FK_Productos_ExpProductos] (Foreign Key)
+       [dbo].[FK_ProdCat_Producto] (Foreign Key)
+       [dbo].[FK_ProdCat_Categoria] (Foreign Key)
+       [dbo].[FK_VentaExp_Producto] (Foreign Key)
+       [dbo].[ActivateBaseStrategy] (Procedure)
+       [dbo].[AssignBarcode] (Procedure)
+       [dbo].[AssignProductCategory] (Procedure)
+       [dbo].[GetActiveStrategy] (Procedure)
+       [dbo].[RegisterSale] (Procedure)
+       [dbo].[SetBusinessStrategy] (Procedure)
+       [dbo].[CreateProductERP] (Procedure)
+
+** Supporting actions

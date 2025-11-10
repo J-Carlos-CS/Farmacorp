@@ -1,0 +1,7 @@
+﻿CREATE PROCEDURE GetActiveStrategy
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SELECT TOP(1) * FROM BusinessStrategy WHERE Active = 1 ORDER BY StartDate DESC;
+END
+GO

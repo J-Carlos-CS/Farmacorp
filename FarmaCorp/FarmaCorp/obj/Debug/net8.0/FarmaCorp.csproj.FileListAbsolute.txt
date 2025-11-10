@@ -1,0 +1,15 @@
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\bin\Debug\net8.0\FarmaCorp.exe
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\bin\Debug\net8.0\FarmaCorp.deps.json
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\bin\Debug\net8.0\FarmaCorp.runtimeconfig.json
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\bin\Debug\net8.0\FarmaCorp.dll
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\bin\Debug\net8.0\FarmaCorp.pdb
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.AssemblyInfoInputs.cache
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.AssemblyInfo.cs
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.csproj.CoreCompileInputs.cache
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.dll
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\refint\FarmaCorp.dll
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.pdb
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.genruntimeconfig.cache
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\ref\FarmaCorp.dll
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp\FarmaCorp\obj\Debug\net8.0\FarmaCorp.csproj.AssemblyReference.cache

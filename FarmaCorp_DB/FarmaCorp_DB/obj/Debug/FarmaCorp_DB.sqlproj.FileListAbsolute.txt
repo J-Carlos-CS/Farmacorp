@@ -1,0 +1,6 @@
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp_DB\FarmaCorp_DB\bin\Debug\FarmaCorp_DB.dacpac
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp_DB\FarmaCorp_DB\obj\Debug\FarmaCorp_DB.sqlproj.AssemblyReference.cache
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp_DB\FarmaCorp_DB\obj\Debug\FarmaCorp_DB.dll
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp_DB\FarmaCorp_DB\obj\Debug\FarmaCorp_DB.pdb
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp_DB\FarmaCorp_DB\bin\Debug\FarmaCorp_DB.dll
+C:\Users\carlo\OneDrive\Documents\Test\FarmaCorp\FarmaCorp_DB\FarmaCorp_DB\bin\Debug\FarmaCorp_DB.pdb
